@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <radialGradient id="shadow-shoe-006" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#111111" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="325" cy="348" rx="235" ry="24" fill="url(#shadow-shoe-006)"/>
+  <!-- Main Upper -->
+  <path d="M126 148 C135 172 178 188 230 184 L280 144 C312 162 365 204 432 224 C495 242 544 256 544 294 L112 294 C108 242 114 173 126 148 Z" fill="#FFFFFF" stroke="#18181B" stroke-opacity="0.15" stroke-width="2"/>
+  <!-- Heel Counter -->
+  <path d="M126 148 C112 190 108 248 112 294 L204 294 C194 246 184 198 164 174 Z" fill="#18181B" stroke="#18181B" stroke-opacity="0.15" stroke-width="2"/>
+  <!-- Toe Box -->
+  <path d="M412 220 C486 240 544 256 544 294 L424 294 C416 266 410 242 412 220 Z" fill="#2563EB" stroke="#18181B" stroke-opacity="0.15" stroke-width="2"/>
+  <!-- Sculpted Side Panel -->
+  <path d="M214 274 C272 252 340 226 406 226 C378 260 320 278 240 284 Z" fill="#7C3AED"/>
+  <path d="M248 238 L334 214 L344 226 L256 250 Z" fill="#7C3AED" opacity="0.88"/>
+  <!-- Laces -->
+  <g stroke="#18181B" stroke-width="7" stroke-linecap="round">
+    <line x1="274" y1="158" x2="314" y2="178"/>
+    <line x1="296" y1="172" x2="338" y2="192"/>
+    <line x1="322" y1="186" x2="364" y2="206"/>
+  </g>
+  <!-- Midsole -->
+  <path d="M104 292 L548 292 C552 312 542 328 518 332 L122 332 C104 330 98 312 104 292 Z" fill="#FFFFFF" stroke="#18181B" stroke-opacity="0.18" stroke-width="2"/>
+  <!-- Outsole Tread -->
+  <path d="M114 330 L534 330 C530 342 516 346 498 346 L132 346 C118 346 112 340 114 330 Z" fill="#2563EB"/>
+  <!-- Subtle Specular Highlight -->
+  <path d="M292 156 C334 184 388 214 456 232" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round"/>
+</svg>
